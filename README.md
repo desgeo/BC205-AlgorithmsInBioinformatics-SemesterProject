@@ -45,6 +45,7 @@ The final statistical pipeline (`df_statistical_analysis.R` and `statistical_ana
 │   ├── raw_counts/                       # Raw scRNA-seq counts (.csv.gz)
 │   ├── MCMC_objects/                     # BASiCS MCMC output (.rds)
 │   ├── final_annotated_dataset.tsv       # Merged TSV of genes and features
+│   ├── gene_lists/                       # Extracted lists of classified genes (.txt)
 │   └── SupplementaryFile2_Gene_features_Complete_Table_hg38_240725.tsv
 ├── scripts/
 │   ├── BASiCS_MCMC_chx.R                 # BASiCS MCMC for CHX experiment
