@@ -60,11 +60,10 @@ The final statistical pipeline (`df_statistical_analysis.R` and `statistical_ana
 │   ├── Figure_2_Common_Genes_Panel.png
 │   └── statistical_results.txt
 ├── results_annotation/                   # Outputs from gene_annotation.R
-│   ├── plot_gene_length_distribution.png
-│   ├── plot_transcript_count.png
-│   ├── plot_chromosome_distribution.png
-│   ├── common_noise_enhanced_genes.tsv
-│   └── common_noise_repressed_genes.tsv
+│   ├── combined_experiments_facets.png   # Faceted exploratory plots across categories
+│   ├── common_genes_facets.png           # Faceted plots directly comparing common genes
+│   ├── common_noise_enhanced_genes.tsv   # Extracted common noise-enhanced genes
+│   └── common_noise_repressed_genes.tsv  # Extracted common noise-repressed genes
 └── README.md
 ~~~
 
