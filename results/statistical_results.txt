@@ -1,0 +1,339 @@
+================================================================
+DETAILED RESULTS OF STATISTICAL TESTS
+================================================================
+
+################################################################
+CONDITION: CHX 
+################################################################
+
+--- Feature: Transcript Counts ( Transcript.count ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  Transcript.count by List_Category
+Kruskal-Wallis chi-squared = 145.66, df = 3, p-value < 2.2e-16
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                mean_down mean_up noise_enhanced
+mean_up         <2e-16    -       -             
+noise_enhanced  0.0520    0.4184  -             
+noise_repressed 5e-05     <2e-16  0.0021        
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_down vs Rest | p-value = 1.8425e-07 | FDR padj = 2.4567e-07
+  * mean_up vs Rest | p-value = < 2.22e-16 | FDR padj = < 2.22e-16
+  * noise_repressed vs Rest | p-value = 5.2021e-08 | FDR padj = 1.0404e-07
+  * noise_enhanced vs Rest | p-value = 0.068838 | FDR padj = 0.068838
+
+----------------------------------------------------------------
+
+--- Feature: Gene GC Content ( gc_content_gene ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  gc_content_gene by List_Category
+Kruskal-Wallis chi-squared = 3.9788, df = 3, p-value = 0.2638
+
+--> No statistically significant difference was found globally (p >= 0.05).
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_down vs Rest | p-value = 0.11437 | FDR padj = 0.26537
+  * mean_up vs Rest | p-value = 0.37073 | FDR padj = 0.40257
+  * noise_repressed vs Rest | p-value = 0.13269 | FDR padj = 0.26537
+  * noise_enhanced vs Rest | p-value = 0.40257 | FDR padj = 0.40257
+
+----------------------------------------------------------------
+
+--- Feature: Exon Events ( EXS_events ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  EXS_events by List_Category
+Kruskal-Wallis chi-squared = 78.247, df = 3, p-value < 2.2e-16
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                mean_down mean_up noise_enhanced
+mean_up         < 2e-16   -       -             
+noise_enhanced  0.22      0.56    -             
+noise_repressed 0.86      1.5e-09 0.22          
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_down vs Rest | p-value = 6.5637e-10 | FDR padj = 1.3127e-09
+  * mean_up vs Rest | p-value = < 2.22e-16 | FDR padj = < 2.22e-16
+  * noise_repressed vs Rest | p-value = 0.26434 | FDR padj = 0.26434
+  * noise_enhanced vs Rest | p-value = 0.2178 | FDR padj = 0.26434
+
+----------------------------------------------------------------
+
+--- Feature: Intron Events ( INTR_events ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  INTR_events by List_Category
+Kruskal-Wallis chi-squared = 126.32, df = 3, p-value < 2.2e-16
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                mean_down mean_up noise_enhanced
+mean_up         <2e-16    -       -             
+noise_enhanced  0.161     0.174   -             
+noise_repressed 0.093     <2e-16  0.093         
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_down vs Rest | p-value = 5.5297e-11 | FDR padj = 1.1059e-10
+  * mean_up vs Rest | p-value = < 2.22e-16 | FDR padj = < 2.22e-16
+  * noise_repressed vs Rest | p-value = 0.0023347 | FDR padj = 0.003113
+  * noise_enhanced vs Rest | p-value = 0.21725 | FDR padj = 0.21725
+
+----------------------------------------------------------------
+
+--- Feature: Intron GC Content ( gc_content_intron ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  gc_content_intron by List_Category
+Kruskal-Wallis chi-squared = 4.8282, df = 3, p-value = 0.1848
+
+--> No statistically significant difference was found globally (p >= 0.05).
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_down vs Rest | p-value = 0.043349 | FDR padj = 0.1734
+  * mean_up vs Rest | p-value = 0.10879 | FDR padj = 0.21758
+  * noise_repressed vs Rest | p-value = 0.20792 | FDR padj = 0.27722
+  * noise_enhanced vs Rest | p-value = 0.60198 | FDR padj = 0.60198
+
+----------------------------------------------------------------
+
+################################################################
+CONDITION: sonkd 
+################################################################
+
+--- Feature: Transcript Counts ( Transcript.count ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  Transcript.count by List_Category
+Kruskal-Wallis chi-squared = 24.845, df = 4, p-value = 5.404e-05
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                 mean_down mean_unregulated mean_up noise_enhanced
+mean_unregulated 0.03202   -                -       -             
+mean_up          0.70411   0.00027          -       -             
+noise_enhanced   0.01373   0.23143          0.00027 -             
+noise_repressed  0.23478   0.73701          0.05816 0.30432       
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_unregulated vs Rest | p-value = 0.011203 | FDR padj = 0.022811
+  * noise_enhanced vs Rest | p-value = 0.11826 | FDR padj = 0.14783
+  * mean_down vs Rest | p-value = 0.013687 | FDR padj = 0.022811
+  * noise_repressed vs Rest | p-value = 0.76629 | FDR padj = 0.76629
+  * mean_up vs Rest | p-value = 5.5379e-05 | FDR padj = 0.00027689
+
+----------------------------------------------------------------
+
+--- Feature: Gene GC Content ( gc_content_gene ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  gc_content_gene by List_Category
+Kruskal-Wallis chi-squared = 63.493, df = 4, p-value = 5.345e-13
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                 mean_down mean_unregulated mean_up noise_enhanced
+mean_unregulated 3.4e-11   -                -       -             
+mean_up          3.8e-05   0.03929          -       -             
+noise_enhanced   1.1e-06   0.36405          0.34195 -             
+noise_repressed  1.4e-09   0.00270          0.00036 0.00270       
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_unregulated vs Rest | p-value = 0.00049954 | FDR padj = 0.0012489
+  * noise_enhanced vs Rest | p-value = 0.40346 | FDR padj = 0.40346
+  * mean_down vs Rest | p-value = 3.6101e-12 | FDR padj = 1.8051e-11
+  * noise_repressed vs Rest | p-value = 0.0014854 | FDR padj = 0.0024757
+  * mean_up vs Rest | p-value = 0.035964 | FDR padj = 0.044955
+
+----------------------------------------------------------------
+
+--- Feature: Exon Events ( EXS_events ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  EXS_events by List_Category
+Kruskal-Wallis chi-squared = 43.996, df = 4, p-value = 6.427e-09
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                 mean_down mean_unregulated mean_up noise_enhanced
+mean_unregulated 0.67413   -                -       -             
+mean_up          0.00266   3.0e-08          -       -             
+noise_enhanced   0.87591   0.67413          0.00014 -             
+noise_repressed  0.02077   0.00911          2.1e-07 0.01681       
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_unregulated vs Rest | p-value = 0.0092017 | FDR padj = 0.015336
+  * noise_enhanced vs Rest | p-value = 0.64653 | FDR padj = 0.64653
+  * mean_down vs Rest | p-value = 0.57459 | FDR padj = 0.64653
+  * noise_repressed vs Rest | p-value = 0.0038384 | FDR padj = 0.0095961
+  * mean_up vs Rest | p-value = 2.8084e-09 | FDR padj = 1.4042e-08
+
+----------------------------------------------------------------
+
+--- Feature: Intron Events ( INTR_events ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  INTR_events by List_Category
+Kruskal-Wallis chi-squared = 37.643, df = 4, p-value = 1.328e-07
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                 mean_down mean_unregulated mean_up noise_enhanced
+mean_unregulated 0.55      -                -       -             
+mean_up          5.0e-05   2.6e-08          -       -             
+noise_enhanced   0.62      0.97             3.8e-05 -             
+noise_repressed  0.86      0.53             5.0e-05 0.55          
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_unregulated vs Rest | p-value = 0.019131 | FDR padj = 0.047828
+  * noise_enhanced vs Rest | p-value = 0.92764 | FDR padj = 0.92764
+  * mean_down vs Rest | p-value = 0.36017 | FDR padj = 0.45021
+  * noise_repressed vs Rest | p-value = 0.24865 | FDR padj = 0.41442
+  * mean_up vs Rest | p-value = 2.3283e-09 | FDR padj = 1.1641e-08
+
+----------------------------------------------------------------
+
+--- Feature: Intron GC Content ( gc_content_intron ) ---
+
+[LEVEL 1] Global Test (Kruskal-Wallis Test)
+
+	Kruskal-Wallis rank sum test
+
+data:  gc_content_intron by List_Category
+Kruskal-Wallis chi-squared = 48.768, df = 4, p-value = 6.528e-10
+
+--> Kruskal-Wallis is significant (p < 0.05). Executing Pairwise Wilcoxon (with Benjamini-Hochberg FDR)...
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df_cond[[feat]] and df_cond$List_Category 
+
+                 mean_down mean_unregulated mean_up noise_enhanced
+mean_unregulated 1.3e-08   -                -       -             
+mean_up          0.00069   0.07412          -       -             
+noise_enhanced   3.8e-05   0.39437          0.43574 -             
+noise_repressed  9.1e-08   0.00798          0.00329 0.00780       
+
+P value adjustment method: BH 
+
+[LEVEL 3] One-vs-Rest Comparisons (Mann-Whitney U with FDR correction)
+  * mean_unregulated vs Rest | p-value = 0.0024565 | FDR padj = 0.0061412
+  * noise_enhanced vs Rest | p-value = 0.38688 | FDR padj = 0.38688
+  * mean_down vs Rest | p-value = 1.4261e-09 | FDR padj = 7.1306e-09
+  * noise_repressed vs Rest | p-value = 0.0046262 | FDR padj = 0.0077104
+  * mean_up vs Rest | p-value = 0.065883 | FDR padj = 0.082354
+
+----------------------------------------------------------------
+
+################################################################
+COMMON GENES: CHX vs sonkd PER CATEGORY
+################################################################
+
+--- Feature: Transcript Counts ( Transcript.count ) ---
+Category: mean_down | Wilcoxon p-value (CHX vs sonkd): 0.013633 
+Category: mean_unregulated | Insufficient data for comparison.
+Category: mean_up | Wilcoxon p-value (CHX vs sonkd): 0.33258 
+Category: noise_enhanced | Wilcoxon p-value (CHX vs sonkd): 0.0074078 
+Category: noise_repressed | Wilcoxon p-value (CHX vs sonkd): 0.0027251 
+
+--- Feature: Gene GC Content ( gc_content_gene ) ---
+Category: mean_down | Wilcoxon p-value (CHX vs sonkd): 2.4802e-12 
+Category: mean_unregulated | Insufficient data for comparison.
+Category: mean_up | Wilcoxon p-value (CHX vs sonkd): 3.7887e-05 
+Category: noise_enhanced | Wilcoxon p-value (CHX vs sonkd): 0.86535 
+Category: noise_repressed | Wilcoxon p-value (CHX vs sonkd): 0.1634 
+
+--- Feature: Exon Events ( EXS_events ) ---
+Category: mean_down | Wilcoxon p-value (CHX vs sonkd): 0.062345 
+Category: mean_unregulated | Insufficient data for comparison.
+Category: mean_up | Wilcoxon p-value (CHX vs sonkd): 0.0040335 
+Category: noise_enhanced | Wilcoxon p-value (CHX vs sonkd): 0.17201 
+Category: noise_repressed | Wilcoxon p-value (CHX vs sonkd): 0.060808 
+
+--- Feature: Intron Events ( INTR_events ) ---
+Category: mean_down | Wilcoxon p-value (CHX vs sonkd): 0.52239 
+Category: mean_unregulated | Insufficient data for comparison.
+Category: mean_up | Wilcoxon p-value (CHX vs sonkd): 0.01581 
+Category: noise_enhanced | Wilcoxon p-value (CHX vs sonkd): 0.10433 
+Category: noise_repressed | Wilcoxon p-value (CHX vs sonkd): 0.82387 
+
+--- Feature: Intron GC Content ( gc_content_intron ) ---
+Category: mean_down | Wilcoxon p-value (CHX vs sonkd): 1.6336e-09 
+Category: mean_unregulated | Insufficient data for comparison.
+Category: mean_up | Wilcoxon p-value (CHX vs sonkd): 0.00016849 
+Category: noise_enhanced | Wilcoxon p-value (CHX vs sonkd): 0.97651 
+Category: noise_repressed | Wilcoxon p-value (CHX vs sonkd): 0.26918 
+
